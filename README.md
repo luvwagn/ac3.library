@@ -63,7 +63,8 @@ make lha        build/ac3.lha for Aminet
 ```
 
 Needs [AmigaPorts' m68k-amigaos-gcc](https://github.com/AmigaPorts/m68k-amigaos-gcc)
-16.2 (rc24 or later; the continuation of bebbo's amiga-gcc) with libnix, a
+16.2 (rc24 or later, built and tested with rc28; the continuation of
+bebbo's amiga-gcc) with libnix, a
 C compiler for the build
 computer, and for the tests amitools' vamos.
 

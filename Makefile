@@ -15,10 +15,10 @@
 #   make lha        build/ac3.lha, for Aminet (no source: it points to
 #                   https://github.com/luvwagn/ac3.library)
 #
-# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later; the continuation
-# of bebbo's amiga-gcc), with libnix (-noixemul), a C compiler for
-# this computer (the IMDCT's tables are made on it), and for the tests
-# amitools' vamos.
+# Needs AmigaPorts' m68k-amigaos-gcc 16.2 (rc24 or later, built and tested
+# with rc28; the continuation of bebbo's amiga-gcc), with libnix
+# (-noixemul), a C compiler for this computer (the IMDCT's tables are made
+# on it), and for the tests amitools' vamos.
 
 CC      = m68k-amigaos-gcc
 STRIP   = m68k-amigaos-strip
